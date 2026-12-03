@@ -9,6 +9,7 @@
 | `main` | Стан до тікета BookingCancellation: політики flexible і strict |
 | `final` | Після PR агента з кейсу: політика moderate, уточнені межі, подія `booking.cancelled` |
 | `theory-2` | `final` + перевірки, які додає theory-2: хуки Claude Code, acceptance-тест, CODEOWNERS |
+| `video-m2t1` | `main` + хуки Claude Code і CLAUDE.md з відео M2T1 про хуки й контури перевірок; другий коміт — тікет виконано. Як повторити демо з відео — у README цієї гілки |
 
 ## Структура
 
